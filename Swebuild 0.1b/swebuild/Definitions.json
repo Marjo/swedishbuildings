@@ -1,0 +1,64 @@
+{
+  "objects": [
+    {
+      "identifier": "marjo151/banvaktarstuga1",
+      "metadata": {
+        "name": "marjo151/banvaktarstuga1",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./banvaktarstuga1",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/ange",
+      "metadata": {
+        "name": "marjo151/ange",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./ange",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/varning1923",
+      "metadata": {
+        "name": "marjo151/varning1923",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./varning1923",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/charcoalpile1",
+      "metadata": {
+        "name": "marjo151/charcoalpile1",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./charcoalpile1",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    }
+  ]
+}
