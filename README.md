@@ -10,10 +10,12 @@ This is where i store models for the game "Railroader", its Swedish buildings of
 
 **Structures:**
 
-Banvaktstuga (railway watchman’s cottage)
-Charcoal burning pile (kolmila)
+Banvaktstuga (railway watchman’s cottage) - banvaktarstuga1
 
-Ånge station \~1918
+Hållplats (railway stop) - hallplats1
+Charcoal burning pile (kolmila) - charcoalpile1
+
+Ånge station \~1918 - Ange
 
 
 
