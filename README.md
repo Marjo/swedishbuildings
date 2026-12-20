@@ -17,6 +17,10 @@ Charcoal burning pile (kolmila) - charcoalpile1
 
 Ånge station \~1918 - Ange
 
+Hällnäs station - hallnas
+
+Gällö station - gallo (The colours can be customizable.)
+
 
 
 **Signals:**
