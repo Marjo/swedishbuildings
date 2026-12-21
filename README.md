@@ -8,21 +8,33 @@ This is where i store models for the game "Railroader", its Swedish buildings of
 
 
 
+The colours can be customizable = \*
+
+
+
+
+
 **Structures:**
 
 Banvaktstuga (railway watchman’s cottage) - banvaktarstuga1
 
-Hållplats (railway stop) - hallplats1
 Charcoal burning pile (kolmila) - charcoalpile1
 
-Ånge station \~1918 - Ange
+Gällö station - gallo \*
 
 Hällnäs station - hallnas
 
-Gällö station - gallo (The colours can be customizable.)
+Hållplats (railway stop) - hallplats1
+Torpshammar station \~1930 - torpshammar \*
+
+Ånge station \~1918 - Ange
+
+
+
+
 
 
 
 **Signals:**
-Sign: Varning för tåg \~1923
+Sign: Varning för tåg \~1923 - varning1923
 
