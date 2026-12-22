@@ -31,7 +31,13 @@ Torpshammar station \~1930 - torpshammar \*
 
 
 
+**Scatter props:**
 
+Stabbar1 lumberstack full - stabbar1 
+
+Stabbar2 lumberstack half - stabbar2
+
+Stabbar3 lumberstack supports - stabbar3)
 
 
 
