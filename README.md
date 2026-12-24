@@ -39,6 +39,12 @@ Stabbar2 lumberstack half - stabbar2
 
 Stabbar3 lumberstack supports - stabbar3)
 
+Utedass (gammalt och nedgånget) - utedass
+
+Utedass - utedassc \*
+
+
+
 
 
 **Signals:**

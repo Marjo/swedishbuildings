@@ -377,6 +377,104 @@
         "cullingRadius": 50,
         "components": {}
       }
+    },
+    {
+      "identifier": "marjo151/utedass",
+      "metadata": {
+        "name": "marjo151/utedass",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./utedass",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/utedassc",
+      "metadata": {
+        "name": "marjo151/utedassc",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./utedassc",
+        "cullingRadius": 50,
+        "styles": {
+          "Renderer.roof": {
+            "color": "#222426",
+            "customize-color": "Roof"
+          },
+          "Renderer.wall": {
+            "color": "#993333",
+            "customize-color": "Wall"
+          },
+          "Renderer.door": {
+            "color": "#087E1C",
+            "customize-color": "Door"
+          },
+          "Renderer.seat": {
+            "color": "#e8e1d3",
+            "customize-color": "Seat"
+          },
+          "Renderer.floor": {
+            "color": "#e8e1d3",
+            "customize-color": "Floor"
+          }
+        },
+        "components": {
+          "door": {
+            "kind": "RendererGroup",
+            "styleClass": "door",
+            "material": {
+              "materialName": "door"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "floor": {
+            "kind": "RendererGroup",
+            "styleClass": "floor",
+            "material": {
+              "materialName": "floor"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "roof": {
+            "kind": "RendererGroup",
+            "styleClass": "roof",
+            "material": {
+              "materialName": "roof"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "seat": {
+            "kind": "RendererGroup",
+            "styleClass": "seat",
+            "material": {
+              "materialName": "seat"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "wall": {
+            "kind": "RendererGroup",
+            "styleClass": "wall",
+            "material": {
+              "materialName": "wall"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          }
+        }
+      }
     }
   ]
 }
