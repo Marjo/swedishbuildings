@@ -20,6 +20,8 @@ Banvaktstuga (railway watchman’s cottage) - banvaktarstuga1
 
 Charcoal burning pile (kolmila) - charcoalpile1
 
+Godsmagasin litet (freight house small) - godsmagasinl \*
+
 Gällö station - gallo \*
 
 Hällnäs station - hallnas

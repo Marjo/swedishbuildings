@@ -1,0 +1,576 @@
+{
+  "objects": [
+    {
+      "identifier": "marjo151/banvaktarstuga1",
+      "metadata": {
+        "name": "marjo151/banvaktarstuga1",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./banvaktarstuga1",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/ange",
+      "metadata": {
+        "name": "marjo151/ange",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./ange",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/varning1923",
+      "metadata": {
+        "name": "marjo151/varning1923",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./varning1923",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/charcoalpile1",
+      "metadata": {
+        "name": "marjo151/charcoalpile1",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./charcoalpile1",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/hallplats1",
+      "metadata": {
+        "name": "marjo151/hallplats1",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": null,
+        "cullingRadius": 50
+      }
+    },
+    {
+      "identifier": "marjo151/hallnas",
+      "metadata": {
+        "name": "marjo151/hallnas",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./hallnas",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/gallo",
+      "metadata": {
+        "name": "marjo151/gallo",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./gallo",
+        "cullingRadius": 50,
+        "styles": {
+          "Renderer.lister": {
+            "color": "#e9e6dc",
+            "customize-color": "Lister"
+          },
+          "Renderer.wall": {
+            "color": "#A6A335",
+            "customize-color": "Wall"
+          },
+          "Renderer.doors": {
+            "color": "#136026",
+            "customize-color": "Doors"
+          },
+          "Renderer.windowMuntin": {
+            "color": "#e9e6dc",
+            "customize-color": "Window muntin"
+          },
+          "Renderer.roofSupport": {
+            "color": "#5c4a38",
+            "customize-color": "Roof Support"
+          },
+          "Renderer.innerRoof": {
+            "color": "#6e5a47",
+            "customize-color": "Inner roof"
+          },
+          "Renderer.trim": {
+            "color": "#e9e6dc",
+            "customize-color": "Trim"
+          },
+          "Renderer.wallUpper": {
+            "color": "#A6A335",
+            "customize-color": "Wall upper"
+          }
+        },
+        "components": {
+          "doors": {
+            "kind": "RendererGroup",
+            "styleClass": "doors",
+            "material": {
+              "materialName": "Doors"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "innerRoof": {
+            "kind": "RendererGroup",
+            "styleClass": "innerRoof",
+            "material": {
+              "materialName": "Inner roof"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "lister": {
+            "kind": "RendererGroup",
+            "styleClass": "lister",
+            "material": {
+              "materialName": "Lister"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "roofSupport": {
+            "kind": "RendererGroup",
+            "styleClass": "roofSupport",
+            "material": {
+              "materialName": "Roof Support"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "trim": {
+            "kind": "RendererGroup",
+            "styleClass": "trim",
+            "material": {
+              "materialName": "Trim"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "wall": {
+            "kind": "RendererGroup",
+            "styleClass": "wall",
+            "material": {
+              "materialName": "Wall"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "wallUpper": {
+            "kind": "RendererGroup",
+            "styleClass": "wallUpper",
+            "material": {
+              "materialName": "Wall upper"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "windowMuntin": {
+            "kind": "RendererGroup",
+            "styleClass": "windowMuntin",
+            "material": {
+              "materialName": "Window muntin"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          }
+        }
+      }
+    },
+    {
+      "identifier": "marjo151/torpshammar",
+      "metadata": {
+        "name": "marjo151/torpshammar",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./torpshammar",
+        "cullingRadius": 50,
+        "styles": {
+          "Renderer.wallMain": {
+            "color": "#E3C33B",
+            "customize-color": "Wall main"
+          },
+          "Renderer.wallSide": {
+            "color": "#E3C33B",
+            "customize-color": "Wall side"
+          },
+          "Renderer.trim": {
+            "color": "#801818",
+            "customize-color": "Trim"
+          },
+          "Renderer.list": {
+            "color": "#801818",
+            "customize-color": "List"
+          },
+          "Renderer.doors": {
+            "color": "#136026",
+            "customize-color": "Doors"
+          },
+          "Renderer.roofInner2": {
+            "color": "#E3C33B",
+            "customize-color": "Roof inner 2"
+          },
+          "Renderer.roofInner": {
+            "color": "#E3C33B",
+            "customize-color": "Roof inner"
+          },
+          "Renderer.windowtrim": {
+            "color": "#136D00",
+            "customize-color": "Windowtrim"
+          }
+        },
+        "components": {
+          "doors": {
+            "kind": "RendererGroup",
+            "styleClass": "doors",
+            "material": {
+              "materialName": "Doors"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "list": {
+            "kind": "RendererGroup",
+            "styleClass": "list",
+            "material": {
+              "materialName": "List"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "roofInner": {
+            "kind": "RendererGroup",
+            "styleClass": "roofInner",
+            "material": {
+              "materialName": "Roof inner"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "roofInner2": {
+            "kind": "RendererGroup",
+            "styleClass": "roofInner2",
+            "material": {
+              "materialName": "Roof inner 2"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "trim": {
+            "kind": "RendererGroup",
+            "styleClass": "trim",
+            "material": {
+              "materialName": "Trim"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "wallMain": {
+            "kind": "RendererGroup",
+            "styleClass": "wallMain",
+            "material": {
+              "materialName": "Wall main"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "wallSide": {
+            "kind": "RendererGroup",
+            "styleClass": "wallSide",
+            "material": {
+              "materialName": "Wall side"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "windowtrim": {
+            "kind": "RendererGroup",
+            "styleClass": "windowtrim",
+            "material": {
+              "materialName": "Windowtrim"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          }
+        }
+      }
+    },
+    {
+      "identifier": "marjo151/stabbar1",
+      "metadata": {
+        "name": "marjo151/stabbar1",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./stabbar1",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/stabbar2",
+      "metadata": {
+        "name": "marjo151/stabbar2",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./stabbar2",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/stabbar3",
+      "metadata": {
+        "name": "marjo151/stabbar3",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./stabbar3",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/utedass",
+      "metadata": {
+        "name": "marjo151/utedass",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./utedass",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "marjo151/utedassc",
+      "metadata": {
+        "name": "marjo151/utedassc",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./utedassc",
+        "cullingRadius": 50,
+        "styles": {
+          "Renderer.roof": {
+            "color": "#222426",
+            "customize-color": "Roof"
+          },
+          "Renderer.wall": {
+            "color": "#993333",
+            "customize-color": "Wall"
+          },
+          "Renderer.door": {
+            "color": "#087E1C",
+            "customize-color": "Door"
+          },
+          "Renderer.seat": {
+            "color": "#e8e1d3",
+            "customize-color": "Seat"
+          },
+          "Renderer.floor": {
+            "color": "#e8e1d3",
+            "customize-color": "Floor"
+          }
+        },
+        "components": {
+          "door": {
+            "kind": "RendererGroup",
+            "styleClass": "door",
+            "material": {
+              "materialName": "door"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "floor": {
+            "kind": "RendererGroup",
+            "styleClass": "floor",
+            "material": {
+              "materialName": "floor"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "roof": {
+            "kind": "RendererGroup",
+            "styleClass": "roof",
+            "material": {
+              "materialName": "roof"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "seat": {
+            "kind": "RendererGroup",
+            "styleClass": "seat",
+            "material": {
+              "materialName": "seat"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "wall": {
+            "kind": "RendererGroup",
+            "styleClass": "wall",
+            "material": {
+              "materialName": "wall"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          }
+        }
+      }
+    },
+    {
+      "identifier": "marjo151/godsmagasinl",
+      "metadata": {
+        "name": "marjo151/godsmagasinl",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./godsmagasinl",
+        "cullingRadius": 50,
+        "styles": {
+          "Renderer.door": {
+            "color": "#264334",
+            "customize-color": "Door"
+          },
+          "Renderer.roofUnder": {
+            "color": "#7d3531",
+            "customize-color": "Roof under"
+          },
+          "Renderer.trim": {
+            "color": "#222426",
+            "customize-color": "Trim"
+          },
+          "Renderer.wall2": {
+            "color": "#7d3531",
+            "customize-color": "Wall 2"
+          },
+          "Renderer.wall": {
+            "color": "#7d3531",
+            "customize-color": "Wall"
+          },
+          "Renderer.sprojs": {
+            "color": "#264334",
+            "customize-color": "Sprojs"
+          }
+        },
+        "components": {
+          "door": {
+            "kind": "RendererGroup",
+            "styleClass": "door",
+            "material": {
+              "materialName": "door"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "roofUnder": {
+            "kind": "RendererGroup",
+            "styleClass": "roofUnder",
+            "material": {
+              "materialName": "roof under"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "trim": {
+            "kind": "RendererGroup",
+            "styleClass": "trim",
+            "material": {
+              "materialName": "trim"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "wall2": {
+            "kind": "RendererGroup",
+            "styleClass": "wall2",
+            "material": {
+              "materialName": "wall 2"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "wall": {
+            "kind": "RendererGroup",
+            "styleClass": "wall",
+            "material": {
+              "materialName": "wall"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          },
+          "sprojs": {
+            "kind": "RendererGroup",
+            "styleClass": "sprojs",
+            "material": {
+              "materialName": "sprojs"
+            },
+            "colorGamma": 1.0,
+            "name": null
+          }
+        }
+      }
+    }
+  ]
+}
