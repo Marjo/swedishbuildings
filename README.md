@@ -35,7 +35,7 @@ Torpshammar station \~1930 - torpshammar \*
 
 **Scatter props:**
 
-Stabbar1 lumberstack full - stabbar1 
+Stabbar1 lumberstack full - stabbar1
 
 Stabbar2 lumberstack half - stabbar2
 
@@ -51,4 +51,8 @@ Utedass - utedassc \*
 
 **Signals:**
 Sign: Varning för tåg \~1923 - varning1923
+
+Sign: Lystring \~1923 ->   - Lystring \* (by changing the colours of the pole, different year models are possible.)
+
+Sign: Lystring 2 \~1923 ->   - Lystring2 \* (by changing the colours of the pole, different year models are possible.)
 
