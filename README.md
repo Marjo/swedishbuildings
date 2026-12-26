@@ -18,8 +18,6 @@ The colours can be customizable = \*
 
 Banvaktstuga (railway watchman’s cottage) - banvaktarstuga1
 
-Charcoal burning pile (kolmila) - charcoalpile1
-
 Godsmagasin litet (freight house small) - godsmagasinl \*
 
 Gällö station - gallo \*
@@ -34,6 +32,10 @@ Torpshammar station \~1930 - torpshammar \*
 
 
 **Scatter props:**
+
+Charcoal burning pile (kolmila) - charcoalpile (larger)
+
+Charcoal burning pile (kolmila) - charcoalpile1
 
 Stabbar1 lumberstack full - stabbar1
 
